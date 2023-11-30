@@ -1,0 +1,9 @@
+[Version]
+Signature="$Windows NT$"
+[Certsrv_Server]
+RenewalKeyLength=4096
+RenewalValidityPeriod=Years
+RenewalValidityPeriodUnits=20
+CRLPeriod=Years
+CRLPeriodUnits=1
+LoadDefaultTemplates=0
